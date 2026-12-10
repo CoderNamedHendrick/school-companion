@@ -5,10 +5,10 @@ packages:
     dependency: transitive
     description:
       name: _discoveryapis_commons
-      sha256: "113c4100b90a5b70a983541782431b82168b3cae166ab130649c36eb3559d498"
+      sha256: "55dd9e9cb83f8b62aa5dd8744d3bfedf79d33f9457c1684916c2b5c69c6e3a9b"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.7"
+    version: "1.0.8"
   _fe_analyzer_shared:
     dependency: transitive
     description:
@@ -197,18 +197,18 @@ packages:
     dependency: "direct main"
     description:
       name: firebase_admin_sdk
-      sha256: b1ef0c20eda905c89a1634ccc19d9dbd7895f42ac60c0cf1de49b20003f168b8
+      sha256: ecbd463fd54625dec5da02f801c8164cf45d4f6ffe3f7f2dcbc1db3402fb8d5c
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.6"
+    version: "0.6.0"
   firebase_functions:
     dependency: "direct main"
     description:
       name: firebase_functions
-      sha256: "36fe4fd2b75d5a2bfa8bf6940f96b4d2030d0c5eb515ede5eaf33f3d0f229af6"
+      sha256: b605c2dc7248364b8cc48e63d1f382cb1b7de7830b42f145a39547ae1c6f9e9f
       url: "https://pub.dev"
     source: hosted
-    version: "0.8.0"
+    version: "0.9.0"
   fixnum:
     dependency: transitive
     description:
@@ -253,10 +253,10 @@ packages:
     dependency: "direct main"
     description:
       name: google_cloud_firestore
-      sha256: cabb0372a109933bbe4844ef42a82e9908952c50372c2b6ab74ca01f96b89304
+      sha256: "9e47a14c05d64fc275dc40ccf976e0a6f72ae5f93bbc2bfd8595bfc685542057"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.5"
+    version: "0.6.0"
   google_cloud_firestore_v1:
     dependency: transitive
     description:
@@ -349,10 +349,10 @@ packages:
     dependency: transitive
     description:
       name: googleapis
-      sha256: "62b5988f228b774448ebd99b53fe8069becb55840f1b28948bb84160373dc0b6"
+      sha256: "48200d0b604fc49ed87053bd8c42711a110e958dd80d52db03cbe723f8fb44dc"
       url: "https://pub.dev"
     source: hosted
-    version: "16.0.0"
+    version: "19.0.0"
   googleapis_auth:
     dependency: transitive
     description:
@@ -381,10 +381,10 @@ packages:
     dependency: transitive
     description:
       name: http2
-      sha256: "480bf904908b4e4ec4fac8117f69f5ff54cf48c12b1761f0a192e1e10196ee7b"
+      sha256: "27348caf6edf1a0dc12cf328fdbec5656ffd61ba8fbd0ebb1473edb04b1f0336"
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.0"
+    version: "3.2.0"
   http_multi_server:
     dependency: transitive
     description:
